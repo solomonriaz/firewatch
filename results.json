@@ -1,0 +1,98 @@
+[
+  {
+    "lookouts": 3,
+    "way": "random",
+    "worth": 0.425,
+    "seen_once": 0.525,
+    "seen_twice": 0.19,
+    "share_of_limit": 0.549
+  },
+  {
+    "lookouts": 3,
+    "way": "highest peaks",
+    "worth": 0.524,
+    "seen_once": 0.592,
+    "seen_twice": 0.366,
+    "share_of_limit": 0.651
+  },
+  {
+    "lookouts": 3,
+    "way": "greedy",
+    "worth": 0.787,
+    "seen_once": 0.876,
+    "seen_twice": 0.58,
+    "share_of_limit": 0.997
+  },
+  {
+    "lookouts": 3,
+    "way": "greedy and swaps",
+    "worth": 0.789,
+    "seen_once": 0.885,
+    "seen_twice": 0.564,
+    "share_of_limit": 0.999
+  },
+  {
+    "lookouts": 6,
+    "way": "random",
+    "worth": 0.535,
+    "seen_once": 0.643,
+    "seen_twice": 0.283,
+    "share_of_limit": 0.573
+  },
+  {
+    "lookouts": 6,
+    "way": "highest peaks",
+    "worth": 0.688,
+    "seen_once": 0.735,
+    "seen_twice": 0.579,
+    "share_of_limit": 0.735
+  },
+  {
+    "lookouts": 6,
+    "way": "greedy",
+    "worth": 0.924,
+    "seen_once": 0.968,
+    "seen_twice": 0.824,
+    "share_of_limit": 0.993
+  },
+  {
+    "lookouts": 6,
+    "way": "greedy and swaps",
+    "worth": 0.927,
+    "seen_once": 0.969,
+    "seen_twice": 0.829,
+    "share_of_limit": 0.995
+  },
+  {
+    "lookouts": 10,
+    "way": "random",
+    "worth": 0.776,
+    "seen_once": 0.856,
+    "seen_twice": 0.588,
+    "share_of_limit": 0.79
+  },
+  {
+    "lookouts": 10,
+    "way": "highest peaks",
+    "worth": 0.766,
+    "seen_once": 0.799,
+    "seen_twice": 0.686,
+    "share_of_limit": 0.779
+  },
+  {
+    "lookouts": 10,
+    "way": "greedy",
+    "worth": 0.973,
+    "seen_once": 0.986,
+    "seen_twice": 0.943,
+    "share_of_limit": 0.991
+  },
+  {
+    "lookouts": 10,
+    "way": "greedy and swaps",
+    "worth": 0.975,
+    "seen_once": 0.988,
+    "seen_twice": 0.946,
+    "share_of_limit": 0.994
+  }
+]
