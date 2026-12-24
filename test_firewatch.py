@@ -69,6 +69,16 @@ def test_worth_by_hand():
         Choice(np.ones((2, 2), bool), np.ones(2), (0.3, 0.7))
 
 
+def test_no_lookout_is_chosen_twice():
+    """Even if no other place adds anything. A second tower at the same place gives no second side."""
+    choice = Choice(np.array([[1, 1], [0, 0], [0, 0]], bool), np.array([0.5, 0.5]))
+    for chosen in (choice.greedy(2), choice.swap([0, 1])):
+        assert len(set(chosen)) == 2
+        assert choice.worth(chosen) == pytest.approx(0.7)
+    with pytest.raises(ValueError):
+        choice.greedy(4)
+
+
 def test_peaks_keep_their_distance():
     land = mountains(40, 1)
     found = peaks(land, 4, apart=1500)
