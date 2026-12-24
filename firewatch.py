@@ -77,14 +77,16 @@ class Choice:
         return np.minimum(count, len(self.credit) - 1)
 
     def gains(self, chosen: Sequence[int]) -> np.ndarray:
-        """What each candidate would add."""
+        """What each candidate would add. The chosen ones cannot be added again."""
         gain = self.sees @ (self.risk * self.credit[self._count(chosen)]).astype(np.float32)
-        gain[list(chosen)] = 0
+        gain[list(chosen)] = -np.inf
         return gain
 
     def greedy(self, count: int) -> list[int]:
         """Always adds the best next one. Never worse than 63% of the best possible set, because a
         lookout adds less the more there already are (Nemhauser, Wolsey and Fisher, 1978)."""
+        if count > len(self.sees):
+            raise ValueError("there are fewer candidates than lookouts")
         chosen: list[int] = []
         for _ in range(count):
             chosen.append(int(self.gains(chosen).argmax()))
